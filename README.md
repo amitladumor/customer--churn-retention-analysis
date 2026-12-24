@@ -47,6 +47,7 @@ Using the IBM Telco Customer Churn dataset, this project analyzes customer behav
 
 ## Dashboard
 The Power BI dashboard provides an interactive view of customer churn and retention performance, supported by key KPIs, customer segmentation, and churn analysis.
+![Customer Churn Dashboard](./customer-churn-dashboard.png)
 
 ## Conclusion
 This project demonstrates an end-to-end data analytics workflow, transforming raw customer data into meaningful insights and practical business recommendations to support customer retention decisions.
